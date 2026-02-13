@@ -20,7 +20,7 @@ export default function Dashboard() {
   const handleFetchUsers = async () => {
     try {
       const response = await api.get("/users");
-      setUsers(response.data);
+      setUsers(response.data?.data);
     } catch (error) {
       console.log(error);
     } finally {

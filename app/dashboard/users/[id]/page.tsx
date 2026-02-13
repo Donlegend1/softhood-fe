@@ -24,7 +24,7 @@ export default function UserDetailPage() {
     const fetchUser = async () => {
       try {
         const res = await api.get(`/users/${userId}`);
-        setUser(res.data);
+        setUser(res.data.data);
       } catch (error) {
         console.error(error);
       } finally {
